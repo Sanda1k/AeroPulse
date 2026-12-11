@@ -33,7 +33,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .flights th,.flights td{padding:12px 14px;text-align:left;border-bottom:1px solid #d5dde5}
 .flights th{background:var(--ink);color:var(--white)}
 .flights tr:hover td{background:#fff6dc}
-.card-img{height:150px;margin:-24px -24px 16px;border-radius:2px 6px 0 0}
+.card-img{height:185px;margin:-24px -24px 16px;border-radius:2px 6px 0 0}
 .c1{background:#7a8fb5}.c2{background:#5a3f6e}.c3{background:#d9a35a}
 @media(max-width:700px){.flights{display:block;overflow-x:auto}}
 .logo img{display:block;height:43px;width:auto}
