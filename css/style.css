@@ -33,3 +33,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .hero{background:linear-gradient(rgba(18,38,63,.55),rgba(18,38,63,.55)),url(../images/hero.jpg) center/cover}
 .icon{display:block;margin-bottom:10px}
 img.card-img{display:block;width:calc(100% + 48px);object-fit:cover}
+.search{display:flex;flex-wrap:wrap;gap:20px}
+.search select{display:block;margin-top:6px;padding:10px 14px;font-size:1rem;border:2px solid var(--ink);border-radius:4px;background:var(--white);color:var(--ink)}
+.count{color:var(--muted);margin:0 0 10px}
